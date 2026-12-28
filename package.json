@@ -1,0 +1,11 @@
+{
+  "name": "pheasant-hunt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pheasant Hunt — a static browser hunting game by Aaron Jensen.",
+  "scripts": {
+    "dev": "node scripts/serve.js",
+    "preview": "node scripts/serve.js",
+    "start": "node scripts/serve.js"
+  }
+}
